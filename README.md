@@ -2,6 +2,8 @@
 
 A 3D endless runner in the browser. Drive a remote-control monster truck through three lanes of traffic, jump off trailer ramps and road-work bumps, ride on car roofs, collect coins and unlock super powers.
 
+![Driving through city traffic in RC Rampage](screenshot.jpg)
+
 **Play:** https://carlosfelipetorres1.github.io/RCRampage/
 
 ## Features
